@@ -18,7 +18,7 @@ The main step was target encoding: for the opening (first 2, 4, 6 moves), for ea
 scikit-learn's GradientBoostingRegressor, with 200 trees, depth 4, learning rate 0.08 and subsample 0.7.
 I also tried certain other models (like liner regression gave me MAE of about 226) and tried stacking linear regression with random forest and gradient boosting but it added very little and took about 25 min also the model gave a 0.88 weight to gradient boosting so i dropped that idea.
 I tried adaboost also but gave a MAE of about 220,decision tree 211,histogram gradient boosting.
-And lightGBM,CatBoost and XG Boost gave similar results. 
+And lightGBM,CatBoost and XG Boost gave similar results as gradient boosting regressor. 
 
 **validation**
 I used a 80 20 split
