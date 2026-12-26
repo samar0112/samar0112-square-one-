@@ -4,7 +4,7 @@ in the first step i created a mapping of all the formats of results and time con
 also i dropped the rows in which either of white or black elo was out of range (100-3500) since it is the value we are predicting we can't replace it using median
 and for cleaning of moves column i took the data from the played moves string (moves_uci and moves_san) and converting string to list of moves
 and to decide the winner i considered that the side which played the last move is the winner (for the missing ones)
-
+ 
 **feature engineering:**
 for feature engg part first i used the basic criterions like number of moves, castling, number of checks, captures happened in opening game middle game and end game (good rated players generally dont trade much in opening)
 i also took a count of how many checks are given by a particular side as check ratio and similar for capture rates (opening captures correlate negatively with Elo, about -0.13, and castling positively, about +0.25)
